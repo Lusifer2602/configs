@@ -2,8 +2,7 @@ either navigate to (if exists) or create a directory named nvim in the .config f
 
 Would look something like /home/<admin`s username>/.config/nvim
 
-run this command in the terminal ' curl -fLo ~/.local/share/nvim/site/autoload/plug.vim --create-dirs \
-     https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim '
+run this command in the terminal ' curl -fLo ~/.local/share/nvim/site/autoload/plug.vim --create-dirs https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim '
 
 here paste the file named init.vim using mv command in terminal or manual copy pasting from the cloned repo.
 or create a file names init.vim and paste the contentst of initial init.vim into this newly created one
